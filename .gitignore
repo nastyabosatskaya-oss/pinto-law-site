@@ -1,0 +1,7 @@
+# в репозиторий идут только сайты A и B, без копий и черновиков
+/*
+!/.gitignore
+!/client-a/
+!/client-b/
+/client-a/index-backup-*.html
+.DS_Store
