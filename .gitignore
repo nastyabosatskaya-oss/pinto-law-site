@@ -1,6 +1,7 @@
 # в репозиторий идут только сайты A и B, без копий и черновиков
 /*
 !/.gitignore
+!/index.html
 !/client-a/
 !/client-b/
 /client-a/index-backup-*.html
