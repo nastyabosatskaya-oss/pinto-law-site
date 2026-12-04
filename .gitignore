@@ -1,8 +1,6 @@
-# в репозиторий идут только сайты A и B, без копий и черновиков
+# в репозиторий идёт только вариант B, без копий и черновиков
 /*
 !/.gitignore
-!/index.html
-!/client-a/
+!/netlify.toml
 !/client-b/
-/client-a/index-backup-*.html
 .DS_Store
